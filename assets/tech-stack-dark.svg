@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 132" width="840" height="132" role="img" aria-label="Tech Stack — Languages, Frameworks and Runtime, Environment and Workflow">
+  <style>
+    .heading { font: 600 11.5px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #38BDF8; letter-spacing: 0.7px; }
+    .pill    { font: 500 12px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #E6EDF3; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="839" height="131" rx="10" ry="10" fill="#0D1117" stroke="#21262D" stroke-width="1" />
+  <line x1="280" y1="18" x2="280" y2="114" stroke="#21262D" stroke-width="1" />
+  <line x1="560" y1="18" x2="560" y2="114" stroke="#21262D" stroke-width="1" />
+
+  <!-- Column 1: Languages -->
+  <text x="140" y="32" text-anchor="middle" class="heading">LANGUAGES</text>
+
+  <rect x="50" y="50" width="94" height="26" rx="6" fill="#1B2234" />
+  <circle cx="63.5" cy="63" r="3.8" fill="#3178C6" />
+  <text x="74" y="67" class="pill">TypeScript</text>
+
+  <rect x="154" y="50" width="76" height="26" rx="6" fill="#1B2234" />
+  <circle cx="167.5" cy="63" r="3.8" fill="#3776AB" />
+  <text x="178" y="67" class="pill">Python</text>
+
+  <rect x="102" y="86" width="76" height="26" rx="6" fill="#1B2234" />
+  <circle cx="115.5" cy="99" r="3.8" fill="#E34F26" />
+  <text x="126" y="103" class="pill">HTML5</text>
+
+  <!-- Column 2: Frameworks & Runtime -->
+  <text x="420" y="32" text-anchor="middle" class="heading">FRAMEWORKS &amp; RUNTIME</text>
+
+  <rect x="344" y="50" width="68" height="26" rx="6" fill="#1B2234" />
+  <circle cx="357.5" cy="63" r="3.8" fill="#61DAFB" />
+  <text x="368" y="67" class="pill">React</text>
+
+  <rect x="422" y="50" width="74" height="26" rx="6" fill="#1B2234" />
+  <circle cx="435.5" cy="63" r="3.8" fill="#E6EDF3" />
+  <text x="446" y="67" class="pill">Next.js</text>
+
+  <rect x="381" y="86" width="78" height="26" rx="6" fill="#1B2234" />
+  <circle cx="394.5" cy="99" r="3.8" fill="#339933" />
+  <text x="405" y="103" class="pill">Node.js</text>
+
+  <!-- Column 3: Environment & Workflow -->
+  <text x="700" y="32" text-anchor="middle" class="heading">ENVIRONMENT &amp; WORKFLOW</text>
+
+  <rect x="635" y="50" width="66" height="26" rx="6" fill="#1B2234" />
+  <circle cx="648.5" cy="63" r="3.8" fill="#FCC624" />
+  <text x="659" y="67" class="pill">Linux</text>
+
+  <rect x="711" y="50" width="54" height="26" rx="6" fill="#1B2234" />
+  <circle cx="724.5" cy="63" r="3.8" fill="#F05032" />
+  <text x="735" y="67" class="pill">Git</text>
+
+  <rect x="662" y="86" width="76" height="26" rx="6" fill="#1B2234" />
+  <circle cx="675.5" cy="99" r="3.8" fill="#8B5CF6" />
+  <text x="686" y="103" class="pill">GitHub</text>
+</svg>
