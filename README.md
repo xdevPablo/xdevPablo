@@ -1,7 +1,8 @@
 <div align="center">
-  <h1>Pablo Guerra Prado</h1>
-  <p><strong>Full-Stack Software Engineer</strong></p>
-  <img src="./assets/tagline.svg" alt="Building practical tools, automation workflows, and web applications." width="720" />
+  <img src="./assets/ofbpgp.jpg" alt="Pablo Guerra Prado - Full-Stack Software Engineer" width="100%" />
+  <p>
+    <img src="./assets/tagline.svg" alt="Building practical tools, automation workflows, and web applications." width="720" />
+  </p>
 </div>
 
 ## About
@@ -11,16 +12,16 @@ Second-year Computer Science student specializing in full-stack engineering and 
 ## Tech Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=58A6FF" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=58A6FF" alt="Python" />
-  <img src="https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=58A6FF" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-161B22?style=for-the-badge&logo=nextdotjs&logoColor=58A6FF" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=58A6FF" alt="Node.js" />
-  <img src="https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=58A6FF" alt="HTML5" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/TypeScript-58A6FF.svg?variant=outline&size=default&mode=dark&logo=typescript" /><img src="https://shieldcn.dev/badge/TypeScript-0969DA.svg?variant=outline&size=default&mode=light&logo=typescript" alt="TypeScript" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Python-58A6FF.svg?variant=outline&size=default&mode=dark&logo=python" /><img src="https://shieldcn.dev/badge/Python-0969DA.svg?variant=outline&size=default&mode=light&logo=python" alt="Python" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/React-58A6FF.svg?variant=outline&size=default&mode=dark&logo=react" /><img src="https://shieldcn.dev/badge/React-0969DA.svg?variant=outline&size=default&mode=light&logo=react" alt="React" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Next.js-58A6FF.svg?variant=outline&size=default&mode=dark&logo=nextdotjs" /><img src="https://shieldcn.dev/badge/Next.js-0969DA.svg?variant=outline&size=default&mode=light&logo=nextdotjs" alt="Next.js" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Node.js-58A6FF.svg?variant=outline&size=default&mode=dark&logo=nodedotjs" /><img src="https://shieldcn.dev/badge/Node.js-0969DA.svg?variant=outline&size=default&mode=light&logo=nodedotjs" alt="Node.js" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/HTML5-58A6FF.svg?variant=outline&size=default&mode=dark&logo=html5" /><img src="https://shieldcn.dev/badge/HTML5-0969DA.svg?variant=outline&size=default&mode=light&logo=html5" alt="HTML5" /></picture>
   <br />
-  <img src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=58A6FF" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=58A6FF" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" alt="GitHub" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Linux-58A6FF.svg?variant=outline&size=default&mode=dark&logo=linux" /><img src="https://shieldcn.dev/badge/Linux-0969DA.svg?variant=outline&size=default&mode=light&logo=linux" alt="Linux" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Git-58A6FF.svg?variant=outline&size=default&mode=dark&logo=git" /><img src="https://shieldcn.dev/badge/Git-0969DA.svg?variant=outline&size=default&mode=light&logo=git" alt="Git" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/GitHub-58A6FF.svg?variant=outline&size=default&mode=dark&logo=github" /><img src="https://shieldcn.dev/badge/GitHub-0969DA.svg?variant=outline&size=default&mode=light&logo=github" alt="GitHub" /></picture>
 </p>
 
 ## GitHub Activity
@@ -34,9 +35,9 @@ Second-year Computer Science student specializing in full-stack engineering and 
 ## Connect
 
 <p align="center">
-  <a href="https://pabloguerrapradoportfolio.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-%E2%86%97-30363D?style=for-the-badge&labelColor=161B22" alt="Portfolio" /></a>
+  <a href="https://pabloguerrapradoportfolio.vercel.app/" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Portfolio-161B22.svg?variant=secondary&size=default&mode=dark&logo=vercel" /><img src="https://shieldcn.dev/badge/Portfolio-EAECEF.svg?variant=secondary&size=default&mode=light&logo=vercel" alt="Portfolio" /></picture></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/pablo-guerra-prado-49968a33b/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-%E2%86%97-30363D?style=for-the-badge&labelColor=161B22" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/pablo-guerra-prado-49968a33b/" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/LinkedIn-161B22.svg?variant=secondary&size=default&mode=dark&logo=ri:FaLinkedin" /><img src="https://shieldcn.dev/badge/LinkedIn-EAECEF.svg?variant=secondary&size=default&mode=light&logo=ri:FaLinkedin" alt="LinkedIn" /></picture></a>
   &nbsp;
-  <a href="mailto:pabloulifeguerra@gmail.com"><img src="https://img.shields.io/badge/Email-%E2%86%97-30363D?style=for-the-badge&labelColor=161B22" alt="Email" /></a>
+  <a href="mailto:pabloulifeguerra@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Email-161B22.svg?variant=secondary&size=default&mode=dark&logo=gmail" /><img src="https://shieldcn.dev/badge/Email-EAECEF.svg?variant=secondary&size=default&mode=light&logo=gmail" alt="Email" /></picture></a>
 </p>
