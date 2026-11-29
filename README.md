@@ -6,7 +6,12 @@
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-## About
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/about-dark.svg" />
+    <img width="100%" src="./assets/headers/about-light.svg" alt="About" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
@@ -15,7 +20,12 @@
   </picture>
 </p>
 
-## Tech Stack
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/tech-stack-dark.svg" />
+    <img width="100%" src="./assets/headers/tech-stack-light.svg" alt="Tech Stack" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
@@ -24,14 +34,24 @@
   </picture>
 </p>
 
-## Featured Projects
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/featured-projects-dark.svg" />
+    <img width="100%" src="./assets/headers/featured-projects-light.svg" alt="Featured Projects" />
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://github.com/xdevPablo/kojiDld"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-kojidld-dark.svg" /><img width="49%" src="./assets/card-kojidld-light.svg" alt="kojiDld — Desktop media extractor and link security scanner" /></picture></a>
   <a href="https://github.com/xdevPablo/KojiX"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-kojix-dark.svg" /><img width="49%" src="./assets/card-kojix-light.svg" alt="KojiX — Async Cyber Threat Intelligence engine" /></picture></a>
 </p>
 
-## GitHub Activity
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/github-activity-dark.svg" />
+    <img width="100%" src="./assets/headers/github-activity-light.svg" alt="GitHub Activity" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
@@ -55,7 +75,12 @@
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-## Connect
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/connect-dark.svg" />
+    <img width="100%" src="./assets/headers/connect-light.svg" alt="Connect" />
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://pabloguerrapradoportfolio.vercel.app/" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Portfolio-1B2234.svg?variant=secondary&size=default&mode=dark&logo=vercel&logoColor=38BDF8" /><img src="https://shieldcn.dev/badge/Portfolio-E6EBF1.svg?variant=secondary&size=default&mode=light&logo=vercel&logoColor=0284C7" alt="Portfolio" /></picture></a>

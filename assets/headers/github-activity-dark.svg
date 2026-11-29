@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 34" width="840" height="34" role="img" aria-label="GitHub Activity">
+  <defs>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#21262D" stop-opacity="1" />
+      <stop offset="100%" stop-color="#21262D" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="15" width="3" height="14" rx="1.5" fill="url(#barGrad)" />
+  <text x="12" y="26.5" font-family='system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="13.5" font-weight="600" letter-spacing="0.2" fill="#E6EDF3">GitHub Activity</text>
+  <rect x="127" y="22" width="675" height="1" fill="url(#lineGrad)" />
+  <text x="840" y="25.5" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" fill="#484F58">04</text>
+</svg>
