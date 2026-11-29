@@ -1,51 +1,51 @@
 <div align="center">
   <img src="./assets/ofbpgp.webp" alt="Pablo Guerra Prado - Full-Stack Software Engineer" width="100%" />
-  <p>
-    <img src="./assets/tagline.svg" alt="Building practical tools, automation workflows, and web applications." width="720" />
-  </p>
 </div>
 
 ## About
 
-Second-year Computer Science student specializing in full-stack engineering and software tooling. My current focus spans process automation, applied AI, OSINT, and Cyber Threat Intelligence.
+> Building practical tools, automation workflows, and web applications.
+
+Second-year Computer Science student focused on turning manual workflows into reliable software.
+
+- **Engineering** — Full-stack web applications, developer utilities, and maintainable software tooling.
+- **Automation & AI** — End-to-end process automation and practical AI integrations for real workflows.
+- **Security & OSINT** — Applied research in Open-Source Intelligence and Cyber Threat Intelligence.
 
 ## Tech Stack
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/TypeScript-58A6FF.svg?variant=outline&size=default&mode=dark&logo=typescript" /><img src="https://shieldcn.dev/badge/TypeScript-0969DA.svg?variant=outline&size=default&mode=light&logo=typescript" alt="TypeScript" /></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Python-58A6FF.svg?variant=outline&size=default&mode=dark&logo=python" /><img src="https://shieldcn.dev/badge/Python-0969DA.svg?variant=outline&size=default&mode=light&logo=python" alt="Python" /></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/React-58A6FF.svg?variant=outline&size=default&mode=dark&logo=react" /><img src="https://shieldcn.dev/badge/React-0969DA.svg?variant=outline&size=default&mode=light&logo=react" alt="React" /></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Next.js-58A6FF.svg?variant=outline&size=default&mode=dark&logo=nextdotjs" /><img src="https://shieldcn.dev/badge/Next.js-0969DA.svg?variant=outline&size=default&mode=light&logo=nextdotjs" alt="Next.js" /></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Node.js-58A6FF.svg?variant=outline&size=default&mode=dark&logo=nodedotjs" /><img src="https://shieldcn.dev/badge/Node.js-0969DA.svg?variant=outline&size=default&mode=light&logo=nodedotjs" alt="Node.js" /></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/HTML5-58A6FF.svg?variant=outline&size=default&mode=dark&logo=html5" /><img src="https://shieldcn.dev/badge/HTML5-0969DA.svg?variant=outline&size=default&mode=light&logo=html5" alt="HTML5" /></picture>
-</p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Linux-58A6FF.svg?variant=outline&size=default&mode=dark&logo=linux" /><img src="https://shieldcn.dev/badge/Linux-0969DA.svg?variant=outline&size=default&mode=light&logo=linux" alt="Linux" /></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Git-58A6FF.svg?variant=outline&size=default&mode=dark&logo=git" /><img src="https://shieldcn.dev/badge/Git-0969DA.svg?variant=outline&size=default&mode=light&logo=git" alt="Git" /></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/GitHub-58A6FF.svg?variant=outline&size=default&mode=dark&logo=github" /><img src="https://shieldcn.dev/badge/GitHub-0969DA.svg?variant=outline&size=default&mode=light&logo=github" alt="GitHub" /></picture>
-</p>
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/TypeScript-1B2234.svg?variant=secondary&size=sm&mode=dark&logo=typescript&logoColor=3178C6" /><img src="https://shieldcn.dev/badge/TypeScript-E6EBF1.svg?variant=secondary&size=sm&mode=light&logo=typescript&logoColor=3178C6" alt="TypeScript" /></picture>&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Python-1B2234.svg?variant=secondary&size=sm&mode=dark&logo=python&logoColor=3776AB" /><img src="https://shieldcn.dev/badge/Python-E6EBF1.svg?variant=secondary&size=sm&mode=light&logo=python&logoColor=3776AB" alt="Python" /></picture>&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/HTML5-1B2234.svg?variant=secondary&size=sm&mode=dark&logo=html5&logoColor=E34F26" /><img src="https://shieldcn.dev/badge/HTML5-E6EBF1.svg?variant=secondary&size=sm&mode=light&logo=html5&logoColor=E34F26" alt="HTML5" /></picture> |
+| **Frameworks & Runtime** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/React-1B2234.svg?variant=secondary&size=sm&mode=dark&logo=react&logoColor=61DAFB" /><img src="https://shieldcn.dev/badge/React-E6EBF1.svg?variant=secondary&size=sm&mode=light&logo=react&logoColor=087EA4" alt="React" /></picture>&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Next.js-1B2234.svg?variant=secondary&size=sm&mode=dark&logo=nextdotjs&logoColor=E6EDF3" /><img src="https://shieldcn.dev/badge/Next.js-E6EBF1.svg?variant=secondary&size=sm&mode=light&logo=nextdotjs&logoColor=18181B" alt="Next.js" /></picture>&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Node.js-1B2234.svg?variant=secondary&size=sm&mode=dark&logo=nodedotjs&logoColor=339933" /><img src="https://shieldcn.dev/badge/Node.js-E6EBF1.svg?variant=secondary&size=sm&mode=light&logo=nodedotjs&logoColor=339933" alt="Node.js" /></picture> |
+| **Environment & Workflow** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Linux-1B2234.svg?variant=secondary&size=sm&mode=dark&logo=linux&logoColor=FCC624" /><img src="https://shieldcn.dev/badge/Linux-E6EBF1.svg?variant=secondary&size=sm&mode=light&logo=linux&logoColor=B45309" alt="Linux" /></picture>&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Git-1B2234.svg?variant=secondary&size=sm&mode=dark&logo=git&logoColor=F05032" /><img src="https://shieldcn.dev/badge/Git-E6EBF1.svg?variant=secondary&size=sm&mode=light&logo=git&logoColor=F05032" alt="Git" /></picture>&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/GitHub-1B2234.svg?variant=secondary&size=sm&mode=dark&logo=github&logoColor=8B5CF6" /><img src="https://shieldcn.dev/badge/GitHub-E6EBF1.svg?variant=secondary&size=sm&mode=light&logo=github&logoColor=7C3AED" alt="GitHub" /></picture> |
 
 ## GitHub Activity
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://meu-github-statss.vercel.app/api?username=xdevPablo&show_icons=true&hide_border=false&hide_rank=true&include_all_commits=true&count_private=true&bg_color=161B22&border_color=30363D&border_radius=8&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&custom_title=GitHub%20Stats&v=7" />
-    <img height="168" src="https://meu-github-statss.vercel.app/api?username=xdevPablo&show_icons=true&hide_border=false&hide_rank=true&include_all_commits=true&count_private=true&bg_color=FFFFFF&border_color=D0D7DE&border_radius=8&title_color=0969DA&icon_color=0969DA&text_color=1F2328&custom_title=GitHub%20Stats&v=7" alt="GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://meu-github-statss.vercel.app/api?username=xdevPablo&show_icons=true&hide_border=false&hide_rank=true&hide=prs,issues,contribs&include_all_commits=true&count_private=true&card_width=420&line_height=40&bg_color=0D1117&border_color=21262D&border_radius=8&title_color=38BDF8&icon_color=8B5CF6&text_color=C9D1D9&custom_title=GitHub%20Stats&v=9" />
+    <img width="49%" src="https://meu-github-statss.vercel.app/api?username=xdevPablo&show_icons=true&hide_border=false&hide_rank=true&hide=prs,issues,contribs&include_all_commits=true&count_private=true&card_width=420&line_height=40&bg_color=FFFFFF&border_color=D0D7DE&border_radius=8&title_color=0284C7&icon_color=7C3AED&text_color=1F2328&custom_title=GitHub%20Stats&v=9" alt="GitHub Stats" />
   </picture>
-  &nbsp;&nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://meu-github-statss.vercel.app/api/top-langs/?username=xdevPablo&layout=compact&hide_border=false&bg_color=161B22&border_color=30363D&border_radius=8&title_color=58A6FF&text_color=C9D1D9&custom_title=Top%20Languages&v=7" />
-    <img height="168" src="https://meu-github-statss.vercel.app/api/top-langs/?username=xdevPablo&layout=compact&hide_border=false&bg_color=FFFFFF&border_color=D0D7DE&border_radius=8&title_color=0969DA&text_color=1F2328&custom_title=Top%20Languages&v=7" alt="Top Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://meu-github-statss.vercel.app/api/top-langs/?username=xdevPablo&layout=compact&hide_border=false&card_width=420&bg_color=0D1117&border_color=21262D&border_radius=8&title_color=38BDF8&text_color=C9D1D9&custom_title=Top%20Languages&v=9" />
+    <img width="49%" src="https://meu-github-statss.vercel.app/api/top-langs/?username=xdevPablo&layout=compact&hide_border=false&card_width=420&bg_color=FFFFFF&border_color=D0D7DE&border_radius=8&title_color=0284C7&text_color=1F2328&custom_title=Top%20Languages&v=9" alt="Top Languages" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/chart/github/commits/xdevPablo.svg?mode=dark&bg=0D1117&border=true&color=38BDF8&title=Public+Commit+History&width=840&height=180" />
+    <img width="100%" src="https://shieldcn.dev/chart/github/commits/xdevPablo.svg?mode=light&bg=FFFFFF&border=true&color=0284C7&title=Public+Commit+History&width=840&height=180" alt="Public Commit History" />
   </picture>
 </p>
 
 ## Connect
 
 <p align="center">
-  <a href="https://pabloguerrapradoportfolio.vercel.app/" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Portfolio-21262D.svg?variant=secondary&size=default&mode=dark&logo=vercel" /><img src="https://shieldcn.dev/badge/Portfolio-EAECEF.svg?variant=secondary&size=default&mode=light&logo=vercel" alt="Portfolio" /></picture></a>
+  <a href="https://pabloguerrapradoportfolio.vercel.app/" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Portfolio-1B2234.svg?variant=secondary&size=default&mode=dark&logo=vercel&logoColor=38BDF8" /><img src="https://shieldcn.dev/badge/Portfolio-E6EBF1.svg?variant=secondary&size=default&mode=light&logo=vercel&logoColor=0284C7" alt="Portfolio" /></picture></a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/pablo-guerra-prado-49968a33b/" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/LinkedIn-21262D.svg?variant=secondary&size=default&mode=dark&logo=ri:FaLinkedin" /><img src="https://shieldcn.dev/badge/LinkedIn-EAECEF.svg?variant=secondary&size=default&mode=light&logo=ri:FaLinkedin" alt="LinkedIn" /></picture></a>
+  <a href="https://www.linkedin.com/in/pablo-guerra-prado-49968a33b/" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/LinkedIn-1B2234.svg?variant=secondary&size=default&mode=dark&logo=ri:FaLinkedin&logoColor=38BDF8" /><img src="https://shieldcn.dev/badge/LinkedIn-E6EBF1.svg?variant=secondary&size=default&mode=light&logo=ri:FaLinkedin&logoColor=0284C7" alt="LinkedIn" /></picture></a>
   &nbsp;&nbsp;
-  <a href="mailto:pabloulifeguerra@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Email-21262D.svg?variant=secondary&size=default&mode=dark&logo=gmail" /><img src="https://shieldcn.dev/badge/Email-EAECEF.svg?variant=secondary&size=default&mode=light&logo=gmail" alt="Email" /></picture></a>
+  <a href="mailto:pabloulifeguerra@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Email-1B2234.svg?variant=secondary&size=default&mode=dark&logo=gmail&logoColor=38BDF8" /><img src="https://shieldcn.dev/badge/Email-E6EBF1.svg?variant=secondary&size=default&mode=light&logo=gmail&logoColor=0284C7" alt="Email" /></picture></a>
 </p>
