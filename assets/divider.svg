@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 4" width="900" height="4" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="baseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0" />
+      <stop offset="20%" stop-color="#8B5CF6" stop-opacity="1" />
+      <stop offset="80%" stop-color="#38BDF8" stop-opacity="1" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0" />
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-150%" width="140%" height="400%">
+      <feGaussianBlur stdDeviation="1.1" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="trackClip">
+      <rect x="0" y="0" width="900" height="4" rx="2" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .pulse {
+      animation: sweep 5.5s ease-in-out infinite;
+    }
+
+    @keyframes sweep {
+      0% {
+        transform: translateX(-220px);
+        opacity: 0;
+      }
+      12% {
+        opacity: 0.95;
+      }
+      88% {
+        opacity: 0.95;
+      }
+      100% {
+        transform: translateX(920px);
+        opacity: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pulse {
+        animation: none;
+        opacity: 0;
+      }
+    }
+  </style>
+
+  <rect x="0" y="1" width="900" height="2" rx="1" fill="url(#baseGrad)" opacity="0.32" />
+
+  <g clip-path="url(#trackClip)">
+    <rect class="pulse" x="0" y="0.5" width="200" height="3" rx="1.5" fill="url(#pulseGrad)" filter="url(#glow)" />
+  </g>
+</svg>

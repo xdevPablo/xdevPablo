@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/ofbpgp.webp" alt="Pablo Guerra Prado - Full-Stack Software Engineer" width="100%" />
+  <img src="./assets/ofbpgp-animated.svg" alt="Pablo Guerra Prado - Full-Stack Software Engineer" width="100%" />
 </div>
 
 ## About
@@ -46,6 +46,37 @@ Second-year Computer Science student focused on turning manual workflows into re
   </tbody>
 </table>
 
+## Featured Projects
+
+<table>
+  <thead>
+    <tr>
+      <th width="510" align="left"><a href="https://github.com/xdevPablo/kojiDld"><strong>kojiDld</strong></a></th>
+      <th width="510" align="left"><a href="https://github.com/xdevPablo/KojiX"><strong>KojiX</strong></a></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top">
+        Desktop media extractor and link security scanner with batch queues, MP3 conversion, and SSL/server inspection.
+        <br /><br />
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Python-1B2234.svg?variant=secondary&size=xs&mode=dark&logo=python&logoColor=3776AB" /><img src="https://shieldcn.dev/badge/Python-E6EBF1.svg?variant=secondary&size=xs&mode=light&logo=python&logoColor=3776AB" alt="Python" /></picture>&nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Flet-1B2234.svg?variant=secondary&size=xs&mode=dark&logo=flutter&logoColor=38BDF8" /><img src="https://shieldcn.dev/badge/Flet-E6EBF1.svg?variant=secondary&size=xs&mode=light&logo=flutter&logoColor=0284C7" alt="Flet" /></picture>&nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/FFmpeg-1B2234.svg?variant=secondary&size=xs&mode=dark&logo=ffmpeg&logoColor=339933" /><img src="https://shieldcn.dev/badge/FFmpeg-E6EBF1.svg?variant=secondary&size=xs&mode=light&logo=ffmpeg&logoColor=339933" alt="FFmpeg" /></picture>&nbsp;
+        <a href="https://github.com/xdevPablo/kojiDld/commits"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/commits/xdevPablo/kojiDld.svg?variant=secondary&size=xs&mode=dark&color=1B2234&logoColor=38BDF8" /><img src="https://shieldcn.dev/github/commits/xdevPablo/kojiDld.svg?variant=secondary&size=xs&mode=light&color=E6EBF1&logoColor=0284C7" alt="kojiDld commits" /></picture></a>
+      </td>
+      <td valign="top">
+        Asynchronous Cyber Threat Intelligence engine correlating Reddit OSINT and NVD/NIST CVEs into Gemini-powered PDF dossiers.
+        <br /><br />
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Python-1B2234.svg?variant=secondary&size=xs&mode=dark&logo=python&logoColor=3776AB" /><img src="https://shieldcn.dev/badge/Python-E6EBF1.svg?variant=secondary&size=xs&mode=light&logo=python&logoColor=3776AB" alt="Python" /></picture>&nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Gemini-1B2234.svg?variant=secondary&size=xs&mode=dark&logo=googlegemini&logoColor=8B5CF6" /><img src="https://shieldcn.dev/badge/Gemini-E6EBF1.svg?variant=secondary&size=xs&mode=light&logo=googlegemini&logoColor=7C3AED" alt="Google Gemini" /></picture>&nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/SQLite-1B2234.svg?variant=secondary&size=xs&mode=dark&logo=sqlite&logoColor=38BDF8" /><img src="https://shieldcn.dev/badge/SQLite-E6EBF1.svg?variant=secondary&size=xs&mode=light&logo=sqlite&logoColor=0284C7" alt="SQLite" /></picture>&nbsp;
+        <a href="https://github.com/xdevPablo/KojiX/commits"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/commits/xdevPablo/KojiX.svg?variant=secondary&size=xs&mode=dark&color=1B2234&logoColor=38BDF8" /><img src="https://shieldcn.dev/github/commits/xdevPablo/KojiX.svg?variant=secondary&size=xs&mode=light&color=E6EBF1&logoColor=0284C7" alt="KojiX commits" /></picture></a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
 ## GitHub Activity
 
 <p align="center">
@@ -64,6 +95,10 @@ Second-year Computer Science student focused on turning manual workflows into re
     <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/chart/github/commits/xdevPablo.svg?mode=dark&bg=0D1117&border=true&color=38BDF8&title=Public+Commit+History&width=840&height=180" />
     <img width="100%" src="https://shieldcn.dev/chart/github/commits/xdevPablo.svg?mode=light&bg=FFFFFF&border=true&color=0284C7&title=Public+Commit+History&width=840&height=180" alt="Public Commit History" />
   </picture>
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
 ## Connect
