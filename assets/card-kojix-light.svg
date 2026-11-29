@@ -1,6 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 148" width="420" height="148" role="img" aria-label="KojiX — Async Cyber Threat Intelligence engine">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="419" height="147" rx="10" ry="10" />
+    </clipPath>
+    <linearGradient id="topGlint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0" />
+      <stop offset="28%" stop-color="#DC2626" stop-opacity="1" />
+      <stop offset="72%" stop-color="#D97706" stop-opacity="1" />
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
   <style>
-    .title { font: 600 16px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #0284C7; }
+    .title { font: 600 16px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
     .arrow { font: 500 15px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #57606A; }
     .desc  { font: 400 12.5px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #1F2328; }
     .pill  { font: 500 11.5px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #1F2328; }
@@ -8,8 +20,14 @@
 
   <rect x="0.5" y="0.5" width="419" height="147" rx="10" ry="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
 
-  <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z" fill="#7C3AED" transform="translate(22 21) scale(0.9)" />
-  <text x="44" y="34" class="title">KojiX</text>
+  <g clip-path="url(#cardClip)">
+    <rect x="12" y="0.5" width="396" height="1" fill="url(#topGlint)" opacity="0.45" />
+  </g>
+
+  <image href="data:image/png;base64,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" x="22" y="18.5" width="28" height="19">
+    <animate attributeName="opacity" values="0.72;1;0.72" dur="3.8s" repeatCount="indefinite" />
+  </image>
+  <text x="58" y="34" class="title"><tspan fill="#1F2328">Koji</tspan><tspan fill="#DC2626">X</tspan></text>
   <text x="398" y="34" text-anchor="end" class="arrow">&#x2197;</text>
 
   <text x="22" y="62" class="desc">Async Cyber Threat Intelligence engine correlating</text>

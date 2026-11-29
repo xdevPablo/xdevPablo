@@ -1,6 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 148" width="420" height="148" role="img" aria-label="kojiDld — Desktop media extractor and link security scanner">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="419" height="147" rx="10" ry="10" />
+    </clipPath>
+    <radialGradient id="cornerGlowL" cx="12%" cy="14%" r="52%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cornerGlowR" cx="90%" cy="12%" r="42%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F43F5E" />
+      <stop offset="50%" stop-color="#EC4899" />
+      <stop offset="100%" stop-color="#FDA4AF" />
+    </linearGradient>
+    <filter id="beamBlur" filterUnits="userSpaceOnUse" x="-10" y="-10" width="440" height="168">
+      <feGaussianBlur stdDeviation="2.2" />
+    </filter>
+  </defs>
+
   <style>
-    .title { font: 600 16px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #38BDF8; }
+    .title { font: 600 16px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .badge { font: 600 9px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #FDA4AF; letter-spacing: 0.6px; }
     .arrow { font: 500 15px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #8B949E; }
     .desc  { font: 400 12.5px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #C9D1D9; }
     .pill  { font: 500 11.5px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #E6EDF3; }
@@ -8,8 +31,26 @@
 
   <rect x="0.5" y="0.5" width="419" height="147" rx="10" ry="10" fill="#0D1117" stroke="#21262D" stroke-width="1" />
 
-  <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z" fill="#8B5CF6" transform="translate(22 21) scale(0.9)" />
-  <text x="44" y="34" class="title">kojiDld</text>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="420" height="148" fill="url(#cornerGlowL)" />
+    <rect x="0" y="0" width="420" height="148" fill="url(#cornerGlowR)" />
+    <rect x="0.5" y="0.5" width="419" height="147" rx="10" ry="10" fill="none" stroke="url(#beamGrad)" stroke-width="3" stroke-opacity="0.28" stroke-linecap="round" stroke-dasharray="180 935" stroke-dashoffset="0" filter="url(#beamBlur)">
+      <animate attributeName="stroke-dashoffset" from="0" to="-1115" dur="6s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <rect x="0.5" y="0.5" width="419" height="147" rx="10" ry="10" fill="none" stroke="url(#beamGrad)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="180 935" stroke-dashoffset="0">
+    <animate attributeName="stroke-dashoffset" from="0" to="-1115" dur="6s" repeatCount="indefinite" />
+  </rect>
+
+  <image href="data:image/png;base64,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" x="22" y="17" width="19" height="22" />
+  <text x="49" y="34" class="title"><tspan fill="#F0F6FC">koji</tspan><tspan fill="#F43F5E">Dld</tspan></text>
+
+  <rect x="302" y="19" width="74" height="18" rx="9" fill="#2A1520" stroke="#F43F5E" stroke-opacity="0.45" stroke-width="0.8" />
+  <circle cx="312" cy="28" r="2.2" fill="#F43F5E">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite" />
+  </circle>
+  <text x="320" y="31.2" class="badge">FEATURED</text>
   <text x="398" y="34" text-anchor="end" class="arrow">&#x2197;</text>
 
   <text x="22" y="62" class="desc">Desktop media extractor and link security scanner</text>
