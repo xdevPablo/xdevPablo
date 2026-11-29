@@ -8,13 +8,12 @@
 
 ## About
 
-> Building practical tools, automation workflows, and web applications.
-
-Second-year Computer Science student focused on turning manual workflows into reliable software.
-
-- **Engineering** — Full-stack web applications, developer utilities, and maintainable software tooling.
-- **Automation & AI** — End-to-end process automation and practical AI integrations for real workflows.
-- **Security & OSINT** — Applied research in Open-Source Intelligence and Cyber Threat Intelligence.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+    <img width="100%" src="./assets/about-light.svg" alt="About — Second-year Computer Science student focused on full-stack engineering, automation, applied AI, OSINT, and Cyber Threat Intelligence." />
+  </picture>
+</p>
 
 ## Tech Stack
 

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 192" width="840" height="192" role="img" aria-label="About — Second-year Computer Science student focused on full-stack engineering, automation, applied AI, OSINT, and Cyber Threat Intelligence.">
+  <style>
+    .tagline { font: 600 14.5px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #F0F6FC; }
+    .sub     { font: 400 12.5px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #8B949E; }
+    .pillar  { font: 600 12px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #E6EDF3; }
+    .body    { font: 400 11.5px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #8B949E; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="839" height="191" rx="10" ry="10" fill="#0D1117" stroke="#21262D" stroke-width="1" />
+
+  <text x="420" y="38" text-anchor="middle" class="tagline">Building practical tools, automation workflows, and web applications.</text>
+  <text x="420" y="62" text-anchor="middle" class="sub">Second-year Computer Science student focused on turning manual workflows into reliable software.</text>
+
+  <line x1="24" y1="86" x2="816" y2="86" stroke="#21262D" stroke-width="1" />
+  <line x1="280" y1="104" x2="280" y2="174" stroke="#21262D" stroke-opacity="0.6" stroke-width="1" />
+  <line x1="560" y1="104" x2="560" y2="174" stroke="#21262D" stroke-opacity="0.6" stroke-width="1" />
+
+  <!-- Column 1: Engineering -->
+  <rect x="24" y="114" width="5" height="5" rx="1.5" fill="#38BDF8" />
+  <text x="36" y="121" class="pillar">Engineering</text>
+  <text x="24" y="144" class="body">Full-stack web applications, developer</text>
+  <text x="24" y="162" class="body">utilities, and maintainable tooling.</text>
+
+  <!-- Column 2: Automation & AI -->
+  <rect x="304" y="114" width="5" height="5" rx="1.5" fill="#818CF8" />
+  <text x="316" y="121" class="pillar">Automation &amp; AI</text>
+  <text x="304" y="144" class="body">End-to-end process automation and</text>
+  <text x="304" y="162" class="body">practical AI workflow integrations.</text>
+
+  <!-- Column 3: Security & OSINT -->
+  <rect x="584" y="114" width="5" height="5" rx="1.5" fill="#8B5CF6" />
+  <text x="596" y="121" class="pillar">Security &amp; OSINT</text>
+  <text x="584" y="144" class="body">Applied research in Open-Source</text>
+  <text x="584" y="162" class="body">and Cyber Threat Intelligence.</text>
+</svg>
