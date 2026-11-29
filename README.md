@@ -55,19 +55,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://meu-github-statss.vercel.app/api?username=xdevPablo&show_icons=true&hide_border=false&hide_rank=true&hide=prs%2Cissues%2Ccontribs&include_all_commits=true&count_private=true&card_width=420&line_height=40&bg_color=0D1117&border_color=21262D&border_radius=8&title_color=38BDF8&icon_color=8B5CF6&text_color=C9D1D9&custom_title=GitHub%20Stats&v=10" />
-    <img width="49%" src="https://meu-github-statss.vercel.app/api?username=xdevPablo&show_icons=true&hide_border=false&hide_rank=true&hide=prs%2Cissues%2Ccontribs&include_all_commits=true&count_private=true&card_width=420&line_height=40&bg_color=FFFFFF&border_color=D0D7DE&border_radius=8&title_color=0284C7&icon_color=7C3AED&text_color=1F2328&custom_title=GitHub%20Stats&v=10" alt="GitHub Stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://meu-github-statss.vercel.app/api/top-langs/?username=xdevPablo&layout=compact&hide_border=false&card_width=420&bg_color=0D1117&border_color=21262D&border_radius=8&title_color=38BDF8&text_color=C9D1D9&custom_title=Top%20Languages&v=10" />
-    <img width="49%" src="https://meu-github-statss.vercel.app/api/top-langs/?username=xdevPablo&layout=compact&hide_border=false&card_width=420&bg_color=FFFFFF&border_color=D0D7DE&border_radius=8&title_color=0284C7&text_color=1F2328&custom_title=Top%20Languages&v=10" alt="Top Languages" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/chart/github/commits/xdevPablo.svg?mode=dark&bg=0D1117&border=true&color=38BDF8&title=Public+Commit+History&width=840&height=180" />
-    <img width="100%" src="https://shieldcn.dev/chart/github/commits/xdevPablo.svg?mode=light&bg=FFFFFF&border=true&color=0284C7&title=Public+Commit+History&width=840&height=180" alt="Public Commit History" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/chart/github/commits/xdevPablo.svg?mode=dark&bg=0D1117&border=true&color=38BDF8&title=Public+Commit+History&width=840&height=210" />
+    <img width="100%" src="https://shieldcn.dev/chart/github/commits/xdevPablo.svg?mode=light&bg=FFFFFF&border=true&color=0284C7&title=Public+Commit+History&width=840&height=210" alt="Public Commit History" />
   </picture>
 </p>
 
