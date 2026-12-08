@@ -3,7 +3,10 @@
 </div>
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <img width="100%" src="./assets/divider-light.svg" alt="" />
+  </picture>
 </p>
 
 <p align="center">
@@ -55,13 +58,23 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/chart/github/commits/xdevPablo.svg?mode=dark&bg=0D1117&border=true&color=38BDF8&title=Public+Commit+History&width=840&height=210" />
-    <img width="100%" src="https://shieldcn.dev/chart/github/commits/xdevPablo.svg?mode=light&bg=FFFFFF&border=true&color=0284C7&title=Public+Commit+History&width=840&height=210" alt="Public Commit History" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-streak-dark.svg" />
+    <img width="100%" src="./assets/activity-streak-light.svg" alt="GitHub Activity — Longest contribution streak and 12-month weekly commit curve" />
   </picture>
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-radar-dark.svg" />
+    <img width="100%" src="./assets/activity-radar-light.svg" alt="GitHub Activity Radar — 12-month distribution across commits, pull requests, reviews, issues, and new repositories" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-sword-dark.svg" />
+    <img width="100%" src="./assets/divider-sword-light.svg" alt="" />
+  </picture>
 </p>
 
 <p align="center">
@@ -72,9 +85,7 @@
 </p>
 
 <p align="center">
-  <a href="https://pabloguerrapradoportfolio.vercel.app/" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Portfolio-1B2234.svg?variant=secondary&size=default&mode=dark&logo=vercel&logoColor=38BDF8" /><img src="https://shieldcn.dev/badge/Portfolio-E6EBF1.svg?variant=secondary&size=default&mode=light&logo=vercel&logoColor=0284C7" alt="Portfolio" /></picture></a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/pablo-guerra-prado-49968a33b/" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/LinkedIn-1B2234.svg?variant=secondary&size=default&mode=dark&logo=ri:FaLinkedin&logoColor=38BDF8" /><img src="https://shieldcn.dev/badge/LinkedIn-E6EBF1.svg?variant=secondary&size=default&mode=light&logo=ri:FaLinkedin&logoColor=0284C7" alt="LinkedIn" /></picture></a>
-  &nbsp;&nbsp;
-  <a href="mailto:pabloulifeguerra@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Email-1B2234.svg?variant=secondary&size=default&mode=dark&logo=gmail&logoColor=38BDF8" /><img src="https://shieldcn.dev/badge/Email-E6EBF1.svg?variant=secondary&size=default&mode=light&logo=gmail&logoColor=0284C7" alt="Email" /></picture></a>
+  <a href="https://pabloguerrapradoportfolio.vercel.app/" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-connect-portfolio-dark.svg" /><img width="32%" src="./assets/card-connect-portfolio-light.svg" alt="Portfolio — Projects &amp; Experience" /></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/pablo-guerra-prado-49968a33b/" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-connect-linkedin-dark.svg" /><img width="32%" src="./assets/card-connect-linkedin-light.svg" alt="LinkedIn — Pablo Guerra Prado" /></picture></a>&nbsp;
+  <a href="mailto:pabloulifeguerra@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-connect-email-dark.svg" /><img width="32%" src="./assets/card-connect-email-light.svg" alt="Email — pabloulifeguerra@gmail.com" /></picture></a>
 </p>

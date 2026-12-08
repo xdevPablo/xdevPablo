@@ -1,35 +1,76 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 192" width="840" height="192" role="img" aria-label="About — Second-year Computer Science student focused on full-stack engineering, automation, applied AI, OSINT, and Cyber Threat Intelligence.">
+  <defs>
+    <linearGradient id="cardBg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="192">
+      <stop offset="0%" stop-color="#160E1C" />
+      <stop offset="100%" stop-color="#110B14" />
+    </linearGradient>
+    <linearGradient id="topGlint" gradientUnits="userSpaceOnUse" x1="140" y1="0" x2="700" y2="0">
+      <stop offset="0%" stop-color="#9333EA" stop-opacity="0" />
+      <stop offset="28%" stop-color="#9333EA" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#C81D4E" stop-opacity="1" />
+      <stop offset="72%" stop-color="#9333EA" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#9333EA" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="68%">
+      <stop offset="0%" stop-color="#C81D4E" stop-opacity="0.075" />
+      <stop offset="55%" stop-color="#9333EA" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#110B14" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="bottomRightGlow" cx="94%" cy="94%" r="38%">
+      <stop offset="0%" stop-color="#9333EA" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#110B14" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="midAccent" gradientUnits="userSpaceOnUse" x1="303.8" y1="113.5" x2="310.2" y2="119.9">
+      <stop offset="0%" stop-color="#C81D4E" />
+      <stop offset="100%" stop-color="#9333EA" />
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="839" height="191" rx="10" ry="10" />
+    </clipPath>
+  </defs>
+
   <style>
-    .tagline { font: 600 14.5px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #1F2328; }
-    .sub     { font: 400 12.5px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #57606A; }
-    .pillar  { font: 600 12px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #1F2328; }
-    .body    { font: 400 11.5px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #57606A; }
+    .tagline { font: 600 14.5px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #F5F0F6; }
+    .sub     { font: 400 12.5px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #B0A2B8; }
+    .pillar  { font: 600 12px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #F5F0F6; }
+    .body    { font: 400 11.5px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #B0A2B8; }
   </style>
 
-  <rect x="0.5" y="0.5" width="839" height="191" rx="10" ry="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="839" height="191" rx="10" ry="10" fill="url(#cardBg)" stroke="#2D1B30" stroke-width="1" />
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="840" height="192" fill="url(#topGlow)" />
+    <rect x="0" y="0" width="840" height="192" fill="url(#bottomRightGlow)" />
+    <rect x="140" y="0.5" width="560" height="1.5" rx="0.75" fill="url(#topGlint)" opacity="0.58" />
+  </g>
+
+  <g fill="none" stroke-width="1.15" opacity="0.55">
+    <path d="M 10 22 L 10 10 L 22 10" stroke="#C81D4E" />
+    <path d="M 830 170 L 830 182 L 818 182" stroke="#9333EA" />
+  </g>
 
   <text x="420" y="38" text-anchor="middle" class="tagline">Building practical tools, automation workflows, and web applications.</text>
   <text x="420" y="62" text-anchor="middle" class="sub">Second-year Computer Science student focused on turning manual workflows into reliable software.</text>
 
-  <line x1="24" y1="86" x2="816" y2="86" stroke="#E5E7EB" stroke-width="1" />
-  <line x1="280" y1="104" x2="280" y2="174" stroke="#E5E7EB" stroke-opacity="0.6" stroke-width="1" />
-  <line x1="560" y1="104" x2="560" y2="174" stroke="#E5E7EB" stroke-opacity="0.6" stroke-width="1" />
+  <line x1="24" y1="86" x2="816" y2="86" stroke="#2D1B30" stroke-width="1" />
+  <line x1="280" y1="104" x2="280" y2="174" stroke="#2D1B30" stroke-opacity="0.7" stroke-width="1" />
+  <line x1="560" y1="104" x2="560" y2="174" stroke="#2D1B30" stroke-opacity="0.7" stroke-width="1" />
 
   <!-- Column 1: Engineering -->
-  <rect x="24" y="114" width="5" height="5" rx="1.5" fill="#0284C7" />
-  <text x="36" y="121" class="pillar">Engineering</text>
+  <polygon points="27,113.5 30.2,116.7 27,119.9 23.8,116.7" fill="#C81D4E" />
+  <text x="38" y="121" class="pillar">Engineering</text>
   <text x="24" y="144" class="body">Full-stack web applications, developer</text>
   <text x="24" y="162" class="body">utilities, and maintainable tooling.</text>
 
   <!-- Column 2: Automation & AI -->
-  <rect x="304" y="114" width="5" height="5" rx="1.5" fill="#4F46E5" />
-  <text x="316" y="121" class="pillar">Automation &amp; AI</text>
+  <polygon points="307,113.5 310.2,116.7 307,119.9 303.8,116.7" fill="url(#midAccent)" />
+  <text x="318" y="121" class="pillar">Automation &amp; AI</text>
   <text x="304" y="144" class="body">End-to-end process automation and</text>
   <text x="304" y="162" class="body">practical AI workflow integrations.</text>
 
   <!-- Column 3: Security & OSINT -->
-  <rect x="584" y="114" width="5" height="5" rx="1.5" fill="#7C3AED" />
-  <text x="596" y="121" class="pillar">Security &amp; OSINT</text>
+  <polygon points="587,113.5 590.2,116.7 587,119.9 583.8,116.7" fill="#9333EA" />
+  <text x="598" y="121" class="pillar">Security &amp; OSINT</text>
   <text x="584" y="144" class="body">Applied research in Open-Source</text>
   <text x="584" y="162" class="body">and Cyber Threat Intelligence.</text>
 </svg>

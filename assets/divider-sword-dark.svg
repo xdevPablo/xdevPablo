@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 156" width="840" height="156" role="presentation" aria-hidden="true">
+  <defs>
+    <radialGradient id="arcaneAura" cx="48%" cy="52%" r="44%">
+      <stop offset="0%" stop-color="#9333EA" stop-opacity="0.28" />
+      <stop offset="38%" stop-color="#7E22CE" stop-opacity="0.14" />
+      <stop offset="68%" stop-color="#C81D4E" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#110B14" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="guardHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#9333EA" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#9333EA" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="horizonGrad" gradientUnits="userSpaceOnUse" x1="20" y1="78" x2="820" y2="78">
+      <stop offset="0%" stop-color="#9333EA" stop-opacity="0" />
+      <stop offset="20%" stop-color="#9333EA" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#C81D4E" stop-opacity="0.7" />
+      <stop offset="80%" stop-color="#9333EA" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#9333EA" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="bladeSteelUpper" gradientUnits="userSpaceOnUse" x1="-126" y1="-11" x2="335" y2="0">
+      <stop offset="0%" stop-color="#E9D5FF" />
+      <stop offset="10%" stop-color="#F43F5E" />
+      <stop offset="34%" stop-color="#9F1239" />
+      <stop offset="60%" stop-color="#7E22CE" />
+      <stop offset="82%" stop-color="#C084FC" />
+      <stop offset="100%" stop-color="#FAF5FF" />
+    </linearGradient>
+
+    <linearGradient id="steelSheenTop" gradientUnits="userSpaceOnUse" x1="0" y1="-11.5" x2="0" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55" />
+      <stop offset="35%" stop-color="#E9D5FF" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#110B14" stop-opacity="0.35" />
+    </linearGradient>
+
+    <linearGradient id="bladeSteelLower" gradientUnits="userSpaceOnUse" x1="-126" y1="11" x2="335" y2="0">
+      <stop offset="0%" stop-color="#4C0519" />
+      <stop offset="28%" stop-color="#2E1038" />
+      <stop offset="62%" stop-color="#3B0764" />
+      <stop offset="88%" stop-color="#6B21A8" />
+      <stop offset="100%" stop-color="#D8B4FE" />
+    </linearGradient>
+
+    <linearGradient id="purpleSweepGrad" gradientUnits="userSpaceOnUse" x1="-65" y1="0" x2="65" y2="0">
+      <stop offset="0%" stop-color="#9333EA" stop-opacity="0" />
+      <stop offset="25%" stop-color="#A855F7" stop-opacity="0.55" />
+      <stop offset="46%" stop-color="#E9D5FF" stop-opacity="0.92" />
+      <stop offset="52%" stop-color="#FFFFFF" stop-opacity="0.98" />
+      <stop offset="64%" stop-color="#C084FC" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#9333EA" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="purpleAuraSweep" gradientUnits="userSpaceOnUse" x1="-95" y1="0" x2="95" y2="0">
+      <stop offset="0%" stop-color="#9333EA" stop-opacity="0" />
+      <stop offset="50%" stop-color="#C084FC" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#9333EA" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="fullerBase" gradientUnits="userSpaceOnUse" x1="-102" y1="0" x2="270" y2="0">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.9" />
+      <stop offset="45%" stop-color="#A855F7" stop-opacity="0.85" />
+      <stop offset="85%" stop-color="#C084FC" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#9333EA" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="forgedGuard" gradientUnits="userSpaceOnUse" x1="-160" y1="-34" x2="-122" y2="34">
+      <stop offset="0%" stop-color="#2A1636" />
+      <stop offset="45%" stop-color="#170C1F" />
+      <stop offset="100%" stop-color="#251029" />
+    </linearGradient>
+
+    <linearGradient id="hiltTrim" gradientUnits="userSpaceOnUse" x1="-162" y1="-34" x2="-122" y2="34">
+      <stop offset="0%" stop-color="#C084FC" />
+      <stop offset="28%" stop-color="#E11D48" />
+      <stop offset="50%" stop-color="#FAF5FF" />
+      <stop offset="72%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#7E22CE" />
+    </linearGradient>
+
+    <linearGradient id="gripCylinder" gradientUnits="userSpaceOnUse" x1="0" y1="-6.5" x2="0" y2="6.5">
+      <stop offset="0%" stop-color="#2E1A3B" />
+      <stop offset="35%" stop-color="#160C1E" />
+      <stop offset="78%" stop-color="#0E0713" />
+      <stop offset="100%" stop-color="#3B1D4A" />
+    </linearGradient>
+
+    <linearGradient id="gemFacet" gradientUnits="userSpaceOnUse" x1="-155" y1="-9" x2="-130" y2="9">
+      <stop offset="0%" stop-color="#F5D0FE" />
+      <stop offset="32%" stop-color="#E11D48" />
+      <stop offset="70%" stop-color="#9333EA" />
+      <stop offset="100%" stop-color="#581C87" />
+    </linearGradient>
+
+    <clipPath id="bladeClip">
+      <polygon points="-126,-11.5 256,-8.2 335,0 256,8.2 -126,11.5" />
+    </clipPath>
+
+    <filter id="purpleGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="softBeamGlow" x="-40%" y="-80%" width="180%" height="260%">
+      <feGaussianBlur stdDeviation="4.5" />
+    </filter>
+  </defs>
+
+  <ellipse cx="420" cy="78" rx="370" ry="66" fill="url(#arcaneAura)" />
+
+  <rect x="20" y="77.4" width="800" height="1.2" fill="url(#horizonGrad)" />
+  <polygon points="62,78 68,74.5 74,78 68,81.5" fill="#A855F7" opacity="0.7" />
+  <polygon points="766,78 772,74.5 778,78 772,81.5" fill="#E11D48" opacity="0.7" />
+
+  <g transform="translate(420, 78) rotate(-10.5)">
+    <circle cx="-142" cy="0" r="46" fill="url(#guardHalo)" />
+    <g transform="translate(-142, 0)">
+      <g opacity="0.48">
+        <circle cx="0" cy="0" r="34" fill="none" stroke="#A855F7" stroke-width="0.85" stroke-dasharray="6 4 1.5 4" />
+        <circle cx="0" cy="0" r="28" fill="none" stroke="#C81D4E" stroke-width="0.6" stroke-dasharray="2 6" />
+        <polygon points="0,-34 3,-29 -3,-29" fill="#C084FC" />
+        <polygon points="0,34 3,29 -3,29" fill="#C084FC" />
+        <polygon points="-34,0 -29,-3 -29,3" fill="#E11D48" />
+        <polygon points="34,0 29,-3 29,3" fill="#E11D48" />
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="28s" repeatCount="indefinite" />
+      </g>
+    </g>
+
+    <polygon points="-314,0 -301,-8.5 -280,-10.2 -271,-5.4 -271,5.4 -280,10.2 -301,8.5" fill="url(#forgedGuard)" stroke="url(#hiltTrim)" stroke-width="1.25" stroke-linejoin="round" />
+    <polygon points="-310,0 -299,-6.5 -282,-7.8 -289,0" fill="#A855F7" opacity="0.22" />
+    <polygon points="-300,0 -289,-5.2 -278,0 -289,5.2" fill="#9333EA" stroke="#E9D5FF" stroke-width="0.55" />
+    <polygon points="-293,0 -289,-2.5 -285,0 -289,2.5" fill="#FAF5FF" />
+
+    <rect x="-272" y="-6.2" width="5.5" height="12.4" rx="1.2" fill="url(#hiltTrim)" />
+
+    <polygon points="-266.5,-5.4 -212,-4.6 -158,-6.4 -158,6.4 -212,4.6 -266.5,5.4" fill="url(#gripCylinder)" stroke="#581C87" stroke-width="0.95" />
+    <g stroke-width="1.15" stroke-linecap="round">
+      <line x1="-256" y1="-5.2" x2="-248" y2="5.2" stroke="#A855F7" opacity="0.85" />
+      <line x1="-242" y1="-5.0" x2="-234" y2="5.0" stroke="#E11D48" opacity="0.85" />
+      <line x1="-228" y1="-4.8" x2="-220" y2="4.8" stroke="#A855F7" opacity="0.85" />
+      <line x1="-214" y1="-4.6" x2="-206" y2="4.6" stroke="#E11D48" opacity="0.85" />
+      <line x1="-200" y1="-5.0" x2="-192" y2="5.0" stroke="#A855F7" opacity="0.85" />
+      <line x1="-186" y1="-5.4" x2="-178" y2="5.4" stroke="#E11D48" opacity="0.85" />
+      <line x1="-172" y1="-5.9" x2="-164" y2="5.9" stroke="#A855F7" opacity="0.85" />
+    </g>
+    <line x1="-264" y1="-2.2" x2="-160" y2="-2.2" stroke="#E9D5FF" stroke-width="0.65" opacity="0.32" />
+    <rect x="-161" y="-7.2" width="5" height="14.4" rx="1" fill="url(#hiltTrim)" />
+
+    <polygon points="-126,-11.5 256,-8.2 335,0 256,8.2 -126,11.5" fill="#140A1A" />
+    <polygon points="-126,0 -120,-11.5 256,-8.2 335,0" fill="url(#bladeSteelUpper)" />
+    <polygon points="-126,0 -120,-11.5 256,-8.2 335,0" fill="url(#steelSheenTop)" />
+    <polygon points="-126,0 -120,11.5 256,8.2 335,0" fill="url(#bladeSteelLower)" />
+
+    <line x1="254" y1="0" x2="334" y2="0" stroke="#FAF5FF" stroke-width="1.1" opacity="0.85" />
+    <polyline points="-120,-11.5 256,-8.2 335,0" fill="none" stroke="#FAF5FF" stroke-width="1.05" opacity="0.9" />
+    <polyline points="-120,11.5 256,8.2 335,0" fill="none" stroke="#C084FC" stroke-width="0.9" opacity="0.72" />
+
+    <polygon points="-98,-3.6 244,-1.6 276,0 244,1.6 -98,3.6" fill="#0C0612" />
+    <polyline points="-96,-3.4 244,-1.5 274,0" fill="none" stroke="#3B0764" stroke-width="0.7" />
+    <polyline points="-96,3.4 244,1.5 274,0" fill="none" stroke="#C084FC" stroke-width="0.55" opacity="0.45" />
+
+    <line x1="-94" y1="0" x2="266" y2="0" stroke="url(#fullerBase)" stroke-width="1.2" />
+    <line x1="-94" y1="0" x2="266" y2="0" stroke="#F3E8FF" stroke-width="2" stroke-linecap="round" stroke-dasharray="58 420" filter="url(#purpleGlow)">
+      <animate attributeName="stroke-dashoffset" values="58; -420; -420" keyTimes="0; 0.46; 1" dur="4.2s" repeatCount="indefinite" />
+    </line>
+
+    <circle cx="-32" cy="0" r="1.7" fill="#FAF5FF" opacity="0.9" />
+    <circle cx="58" cy="0" r="1.6" fill="#C084FC" opacity="0.92" />
+    <circle cx="148" cy="0" r="1.5" fill="#F43F5E" opacity="0.9" />
+    <circle cx="222" cy="0" r="1.3" fill="#E9D5FF" opacity="0.85" />
+
+    <g clip-path="url(#bladeClip)">
+      <g>
+        <polygon points="-95,-18 95,-18 60,18 -130,18" fill="url(#purpleAuraSweep)" filter="url(#softBeamGlow)" />
+        <animateTransform attributeName="transform" type="translate" values="-220 0; 470 0; 470 0" keyTimes="0; 0.46; 1" dur="4.2s" repeatCount="indefinite" />
+      </g>
+      <g>
+        <polygon points="-58,-16 58,-16 28,16 -88,16" fill="url(#purpleSweepGrad)" />
+        <polygon points="-98,-16 -76,-16 -106,16 -128,16" fill="#D8B4FE" opacity="0.45" />
+        <animateTransform attributeName="transform" type="translate" values="-220 0; 470 0; 470 0" keyTimes="0; 0.46; 1" dur="4.2s" repeatCount="indefinite" />
+      </g>
+    </g>
+
+    <g transform="translate(334, 0)" filter="url(#purpleGlow)">
+      <path d="M 0,-11 L 2,-2 L 11,0 L 2,2 L 0,11 L -2,2 L -11,0 L -2,-2 Z" fill="#E9D5FF">
+        <animate attributeName="opacity" values="0; 0; 0.95; 0; 0" keyTimes="0; 0.36; 0.45; 0.58; 1" dur="4.2s" repeatCount="indefinite" />
+      </path>
+    </g>
+
+    <polygon points="-128,-12.6 -90,-11.8 -90,11.8 -128,12.6" fill="url(#forgedGuard)" stroke="url(#hiltTrim)" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="-119" y1="-7.2" x2="-98" y2="-7.2" stroke="#E11D48" stroke-width="0.95" />
+    <line x1="-119" y1="7.2" x2="-98" y2="7.2" stroke="#C084FC" stroke-width="0.95" />
+    <polygon points="-114,0 -108.5,-3.6 -103,0 -108.5,3.6" fill="#A855F7" stroke="#FAF5FF" stroke-width="0.45" />
+
+    <path d="M -158,-7.2 L -149,-15.5 L -133,-35 L -134,-17.5 L -116,-12.5 L -126,-5.2 L -126,5.2 L -116,12.5 L -134,17.5 L -133,35 L -149,15.5 L -158,7.2 L -151,0 Z" fill="url(#forgedGuard)" stroke="url(#hiltTrim)" stroke-width="1.45" stroke-linejoin="round" />
+    <polyline points="-146,-13.5 -136,-27.5 -137,-16" fill="none" stroke="#E11D48" stroke-width="0.95" opacity="0.9" />
+    <polyline points="-146,13.5 -136,27.5 -137,16" fill="none" stroke="#C084FC" stroke-width="0.95" opacity="0.9" />
+    <polygon points="-128,-9.5 -121,-11 -125,-6.5" fill="#C084FC" opacity="0.8" />
+    <polygon points="-128,9.5 -121,11 -125,6.5" fill="#E11D48" opacity="0.8" />
+
+    <g filter="url(#purpleGlow)">
+      <polygon points="-155,0 -142,-9.5 -128,0 -142,9.5" fill="url(#gemFacet)" stroke="#FAF5FF" stroke-width="0.75" />
+      <polygon points="-151,0 -142,-6.8 -133,0 -142,-1.5" fill="#FAF5FF" opacity="0.35" />
+      <polygon points="-147,0 -142,-4 -137,0 -142,4" fill="#FAF5FF">
+        <animate attributeName="opacity" values="0.65; 1; 0.65" dur="2.1s" repeatCount="indefinite" />
+      </polygon>
+    </g>
+  </g>
+
+  <g>
+    <polygon points="535,28 538,25 541,28 538,31" fill="#C084FC" opacity="0.8">
+      <animate attributeName="opacity" values="0.2; 0.95; 0.2" dur="2.9s" repeatCount="indefinite" />
+    </polygon>
+    <polygon points="658,18 660.5,15.5 663,18 660.5,20.5" fill="#E9D5FF" opacity="0.75">
+      <animate attributeName="opacity" values="0.85; 0.15; 0.85" dur="3.4s" repeatCount="indefinite" />
+    </polygon>
+    <polygon points="348,124 350.5,121.5 353,124 350.5,126.5" fill="#E11D48" opacity="0.7">
+      <animate attributeName="opacity" values="0.25; 0.9; 0.25" dur="2.6s" repeatCount="indefinite" />
+    </polygon>
+    <circle cx="468" cy="112" r="1.7" fill="#A855F7" opacity="0.75">
+      <animate attributeName="opacity" values="0.15; 0.9; 0.15" dur="3.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="712" cy="44" r="1.5" fill="#F43F5E" opacity="0.7">
+      <animate attributeName="opacity" values="0.8; 0.2; 0.8" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+  </g>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 28" width="840" height="28" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="bladeLeft" gradientUnits="userSpaceOnUse" x1="28" y1="14" x2="394" y2="14">
+      <stop offset="0%" stop-color="#9333EA" stop-opacity="0" />
+      <stop offset="32%" stop-color="#9333EA" stop-opacity="0.55" />
+      <stop offset="76%" stop-color="#C81D4E" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="bladeRight" gradientUnits="userSpaceOnUse" x1="446" y1="14" x2="812" y2="14">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="1" />
+      <stop offset="24%" stop-color="#C81D4E" stop-opacity="0.92" />
+      <stop offset="68%" stop-color="#9333EA" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#9333EA" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="ridgeGrad" gradientUnits="userSpaceOnUse" x1="120" y1="14" x2="720" y2="14">
+      <stop offset="0%" stop-color="#E9D5FF" stop-opacity="0" />
+      <stop offset="35%" stop-color="#E9D5FF" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.85" />
+      <stop offset="65%" stop-color="#E9D5FF" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#E9D5FF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="guardGrad" gradientUnits="userSpaceOnUse" x1="420" y1="2" x2="420" y2="26">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="50%" stop-color="#E11D48" />
+      <stop offset="100%" stop-color="#9333EA" />
+    </linearGradient>
+    <radialGradient id="centerAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C81D4E" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#9333EA" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#9333EA" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="420" cy="14" rx="88" ry="12" fill="url(#centerAura)" />
+
+  <!-- Symmetric tapered editorial blade silhouettes -->
+  <polygon points="28,14 388,12.6 394,14 388,15.4" fill="url(#bladeLeft)" />
+  <polygon points="812,14 452,12.6 446,14 452,15.4" fill="url(#bladeRight)" />
+
+  <!-- Razor-thin specular spine ridge -->
+  <rect x="130" y="13.7" width="260" height="0.6" fill="url(#ridgeGrad)" opacity="0.65" />
+  <rect x="450" y="13.7" width="260" height="0.6" fill="url(#ridgeGrad)" opacity="0.65" />
+
+  <!-- Outer subtle blade notches -->
+  <polygon points="154,14 157,12.2 160,14 157,15.8" fill="#A855F7" opacity="0.48" />
+  <polygon points="680,14 683,12.2 686,14 683,15.8" fill="#A855F7" opacity="0.48" />
+
+  <!-- Inner flanking diamonds -->
+  <polygon points="397,14 401,11.6 405,14 401,16.4" fill="#A855F7" opacity="0.88">
+    <animate attributeName="opacity" values="0.65;0.98;0.65" dur="4.4s" repeatCount="indefinite" />
+  </polygon>
+  <polygon points="435,14 439,11.6 443,14 439,16.4" fill="#A855F7" opacity="0.88">
+    <animate attributeName="opacity" values="0.65;0.98;0.65" dur="4.4s" repeatCount="indefinite" />
+  </polygon>
+
+  <!-- Minimal geometric sword crossguard & seal -->
+  <polyline points="410,14 416.5,9.6 420,11 423.5,9.6 430,14" fill="none" stroke="#A855F7" stroke-width="0.85" opacity="0.7" />
+  <polyline points="410,14 416.5,18.4 420,17 423.5,18.4 430,14" fill="none" stroke="#A855F7" stroke-width="0.85" opacity="0.7" />
+  <path d="M 420 2.5 L 422.4 10.6 L 428.5 14 L 422.4 17.4 L 420 25.5 L 417.6 17.4 L 411.5 14 L 417.6 10.6 Z" fill="url(#guardGrad)">
+    <animate attributeName="opacity" values="0.85;1;0.85" dur="4.4s" repeatCount="indefinite" />
+  </path>
+  <polygon points="420,10.8 423.2,14 420,17.2 416.8,14" fill="#F5F0F6" stroke="#881337" stroke-width="0.8" />
+</svg>
