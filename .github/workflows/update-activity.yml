@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: '0 6 * * *'
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'scripts/generate_activity_svgs.py'
+      - '.github/workflows/update-activity.yml'
 
 permissions:
   contents: write
@@ -19,6 +25,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -28,12 +36,13 @@ jobs:
       - name: Generate GitHub activity SVGs
         env:
           GH_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
+          TOKEN_SOURCE: ${{ secrets.METRICS_TOKEN != '' && 'METRICS_TOKEN' || 'GITHUB_TOKEN' }}
           GITHUB_USERNAME: xdevPablo
         run: python scripts/generate_activity_svgs.py
 
       - name: Commit and push updated SVGs
         run: |
-          if [ -z "$(git status --porcelain -- assets/activity-*.svg)" ]; then
+          if [ -z "$(git status --porcelain assets/activity-*.svg)" ]; then
             echo "No changes in activity SVGs."
             exit 0
           fi
@@ -41,4 +50,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/activity-*.svg
           git commit -m "chore(activity): update GitHub activity SVGs"
-          git push
+          git pull --rebase origin "${GITHUB_REF_NAME:-main}"
+          git push origin "HEAD:${GITHUB_REF_NAME:-main}"

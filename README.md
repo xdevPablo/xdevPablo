@@ -50,6 +50,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/xdevPablo/note2pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-note2pdf-dark.svg" /><img width="100%" src="./assets/card-note2pdf-light.svg" alt="note2pdf — Handwritten notebook to structured Markdown and A4 PDF converter powered by Gemini AI" /></picture></a>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/github-activity-dark.svg" />
     <img width="100%" src="./assets/headers/github-activity-light.svg" alt="GitHub Activity" />

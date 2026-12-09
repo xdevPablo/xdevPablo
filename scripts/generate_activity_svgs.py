@@ -135,15 +135,20 @@ THEMES: dict[str, dict[str, str]] = {
 }
 
 
-def fetch_github_activity(username: str, token: str) -> dict[str, Any]:
-    """Fetch 12-month contribution collection via GitHub GraphQL API."""
-    now_utc = dt.datetime.now(dt.timezone.utc)
-    # 364 days guarantees strictly <= 1 year (safe on leap & non-leap years)
-    from_dt = now_utc - dt.timedelta(days=364)
+def fetch_github_activity(username: str, token: str) -> tuple[dict[str, Any], str, str]:
+    """Fetch 12-month contribution collection via GitHub GraphQL API.
+
+    Uses a strict 364-day UTC ISO-8601 window ending at `now_utc` so the span
+    never exceeds GitHub's 1-year GraphQL limit and never uses future timestamps.
+    """
+    to_dt = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
+    from_dt = to_dt - dt.timedelta(days=364)
+    from_iso = from_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+    to_iso = to_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
     variables = {
         "login": username,
-        "from": from_dt.strftime("%Y-%m-%dT00:00:00Z"),
-        "to": now_utc.strftime("%Y-%m-%dT23:59:59Z"),
+        "from": from_iso,
+        "to": to_iso,
     }
     payload = json.dumps({"query": GRAPHQL_QUERY, "variables": variables}).encode("utf-8")
     req = urllib.request.Request(
@@ -160,21 +165,30 @@ def fetch_github_activity(username: str, token: str) -> dict[str, Any]:
 
     try:
         with urllib.request.urlopen(req, timeout=30) as resp:
-            body = json.loads(resp.read().decode("utf-8"))
+            raw_body = resp.read().decode("utf-8")
     except urllib.error.HTTPError as exc:
         detail = exc.read().decode("utf-8", errors="replace")
         raise RuntimeError(f"GitHub GraphQL HTTP {exc.code}: {detail}") from exc
     except urllib.error.URLError as exc:
         raise RuntimeError(f"GitHub GraphQL network error: {exc.reason}") from exc
 
+    try:
+        body = json.loads(raw_body)
+    except ValueError as exc:
+        raise RuntimeError(f"GitHub GraphQL invalid JSON response: {raw_body[:500]}") from exc
+
     if body.get("errors"):
-        raise RuntimeError(f"GitHub GraphQL returned errors: {body['errors']}")
+        formatted_errors = json.dumps(body["errors"], ensure_ascii=False)
+        raise RuntimeError(f"GitHub GraphQL returned errors: {formatted_errors}")
 
     user = (body.get("data") or {}).get("user")
     if not user or not user.get("contributionsCollection"):
-        raise RuntimeError(f"No contributionsCollection found for user '{username}'.")
+        raise RuntimeError(
+            f"No contributionsCollection found for user '{username}' "
+            f"(data={json.dumps(body.get('data'), ensure_ascii=False)})."
+        )
 
-    return user["contributionsCollection"]
+    return user["contributionsCollection"], from_iso, to_iso
 
 
 def build_demo_activity() -> dict[str, Any]:
@@ -300,9 +314,9 @@ def compute_metrics(collection: dict[str, Any]) -> dict[str, Any]:
             cur_start = None
         prev_day = day
 
-    commits = int(collection.get("totalCommitContributions") or 0) + int(
-        collection.get("restrictedContributionsCount") or 0
-    )
+    public_commits = int(collection.get("totalCommitContributions") or 0)
+    restricted_contributions = int(collection.get("restrictedContributionsCount") or 0)
+    commits = public_commits + restricted_contributions
     prs = int(collection.get("totalPullRequestContributions") or 0)
     reviews = int(collection.get("totalPullRequestReviewContributions") or 0)
     issues = int(collection.get("totalIssueContributions") or 0)
@@ -327,6 +341,13 @@ def compute_metrics(collection: dict[str, Any]) -> dict[str, Any]:
 
     return {
         "total_contributions": total_contributions,
+        "public_commits": public_commits,
+        "restricted_contributions": restricted_contributions,
+        "commits": commits,
+        "prs": prs,
+        "reviews": reviews,
+        "issues": issues,
+        "new_repos": repos,
         "active_days": active_days,
         "total_days": total_days,
         "peak_week": peak_week,
@@ -852,6 +873,40 @@ def render_radar_svg(metrics: dict[str, Any], mode: str) -> str:
 """
 
 
+def is_ci_environment() -> bool:
+    """Return True when running inside GitHub Actions or another CI environment."""
+    ci_flag = os.getenv("CI", "").strip().lower() in {"1", "true", "yes"}
+    gha_flag = os.getenv("GITHUB_ACTIONS", "").strip().lower() == "true"
+    return ci_flag or gha_flag
+
+
+def resolve_token() -> tuple[str, str]:
+    """Resolve GitHub API token and non-sensitive source label."""
+    gh_token = (os.getenv("GH_TOKEN") or "").strip()
+    github_token = (os.getenv("GITHUB_TOKEN") or "").strip()
+    token = gh_token or github_token
+
+    explicit_source = (os.getenv("TOKEN_SOURCE") or "").strip()
+    if token:
+        if explicit_source:
+            source = explicit_source
+        elif gh_token:
+            source = "GH_TOKEN"
+        else:
+            source = "GITHUB_TOKEN"
+    else:
+        source = "NONE"
+
+    return token, source
+
+
+def redact_secret(message: str, secret: str) -> str:
+    """Ensure the API token is never printed to logs."""
+    if secret and secret in message:
+        return message.replace(secret, "***REDACTED***")
+    return message
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description="Generate dark/light GitHub activity SVGs (Longest Streak + Pentagonal Radar)."
@@ -877,21 +932,46 @@ def main(argv: list[str] | None = None) -> int:
     out_dir = Path(args.output_dir) if args.output_dir else repo_root / "assets"
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    token = os.getenv("GH_TOKEN") or os.getenv("GITHUB_TOKEN") or ""
+    ci_mode = is_ci_environment()
+    token, token_source = resolve_token()
+    window_label = "demo-365d"
 
     if args.demo:
-        print("[activity] Generating SVGs in --demo mode.")
-        collection = build_demo_activity()
-    elif token:
-        print(f"[activity] Fetching 12-month GraphQL activity for '{args.username}'...")
-        collection = fetch_github_activity(args.username, token)
-    else:
-        if os.getenv("CI"):
+        if ci_mode:
             print(
-                "[activity] ERROR: Neither GH_TOKEN nor GITHUB_TOKEN is set in CI environment.",
+                "[activity] ERROR: --demo mode is forbidden in CI environments; refusing to generate fake data.",
                 file=sys.stderr,
             )
             return 1
+        token_source = "DEMO"
+        print(f"[activity] Generating SVGs in --demo mode for '{args.username}'.")
+        collection = build_demo_activity()
+    elif token:
+        print(
+            f"[activity] Fetching 12-month GraphQL activity for '{args.username}' "
+            f"(token_source={token_source})..."
+        )
+        if token_source == "GITHUB_TOKEN":
+            print(
+                "[activity] NOTE: Using GITHUB_TOKEN fallback — private/restricted contributions "
+                "may be excluded unless secrets.METRICS_TOKEN (PAT with read:user/repo) is configured."
+            )
+        try:
+            collection, from_iso, to_iso = fetch_github_activity(args.username, token)
+            window_label = f"{from_iso}..{to_iso}"
+        except Exception as exc:
+            safe_msg = redact_secret(str(exc), token)
+            print(f"[activity] ERROR: {safe_msg}", file=sys.stderr)
+            return 1
+    else:
+        if ci_mode:
+            print(
+                "[activity] ERROR: Neither GH_TOKEN nor GITHUB_TOKEN is set in CI environment; "
+                "refusing to fall back to --demo.",
+                file=sys.stderr,
+            )
+            return 1
+        token_source = "DEMO_LOCAL_FALLBACK"
         print("[activity] No GH_TOKEN/GITHUB_TOKEN found locally; falling back to --demo data.")
         collection = build_demo_activity()
 
@@ -910,9 +990,15 @@ def main(argv: list[str] | None = None) -> int:
         print(f"[activity] Wrote {target}")
 
     print(
-        f"[activity] Done — total={metrics['total_contributions']}, "
-        f"longest_streak={metrics['longest_streak']}d, "
-        f"active_days={metrics['active_days']}/{metrics['total_days']}."
+        f"[activity] Audit summary — user={args.username} | token_source={token_source} | window={window_label}\n"
+        f"[activity]   totalContributions={metrics['total_contributions']} | "
+        f"restrictedContributionsCount={metrics['restricted_contributions']}\n"
+        f"[activity]   commits={metrics['commits']} (public={metrics['public_commits']} + "
+        f"restricted={metrics['restricted_contributions']}) | PRs={metrics['prs']} | "
+        f"reviews={metrics['reviews']} | issues={metrics['issues']} | new_repos={metrics['new_repos']}\n"
+        f"[activity]   longest_streak={metrics['longest_streak']}d | "
+        f"active_days={metrics['active_days']}/{metrics['total_days']} | "
+        f"peak_week={metrics['peak_week']}/wk"
     )
     return 0
 
